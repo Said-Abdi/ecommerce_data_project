@@ -7,7 +7,8 @@ print(df)
 
 # 2. Nadiifinta xogta: Meelaha eberka ah (nulls) ka buuxi wax ku haboon
 df['amount'] = df['amount'].fillna(0)  # Haddii amount uu maqan yahay ka dhig 0
-df['status'] = df['status'].fillna('unknown')  # Haddii status maqan yahay ka dhig unknown
+# Haddii status maqan yahay ka dhig unknown
+df['status'] = df['status'].fillna('unknown')
 
 print("\n--- Xogtii Kadib Nadiifinta ---")
 print(df)
